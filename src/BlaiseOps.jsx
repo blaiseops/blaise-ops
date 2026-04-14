@@ -102,11 +102,16 @@ export default function BlaiseOps() {
     return e;
   };
 
-  const handleSubmit = () => {
-    const e = validate();
-    if (Object.keys(e).length) { setErrors(e); return; }
-    setSubmitted(true);
-  };
+  const handleSubmit = async () => {
+  const e = validate();
+  if (Object.keys(e).length) { setErrors(e); return; }
+  await fetch("https://formspree.io/f/xwvapyzk", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(form),
+  });
+  setSubmitted(true);
+};
 
   const LogoMark = ({ height = 36, inverted = true }) => (
     logoError ? (
