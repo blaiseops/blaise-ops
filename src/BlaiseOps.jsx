@@ -501,7 +501,10 @@ export default function BlaiseOps() {
                 </p>
                 <div style={{background:"rgba(249,115,22,.06)",border:"1px solid rgba(249,115,22,.15)",borderRadius:12,padding:"20px 24px"}}>
                   <p style={{fontSize:14,color:"rgba(241,245,249,.5)",marginBottom:8}}>Want to move faster?</p>
-                  <p style={{fontSize:15,fontWeight:500,color:ORANGE}}>Book a 20-min call → calendly.com/blaise-ops</p>
+                  <a href="https://calendly.com/blaiseops" target="_blank" rel="noreferrer"
+  style={{fontSize:15,fontWeight:500,color:ORANGE,textDecoration:"none"}}>
+  Book a 20-min call → calendly.com/blaiseops
+</a>
                 </div>
               </div>
             )}
